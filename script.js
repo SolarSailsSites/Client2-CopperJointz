@@ -183,6 +183,7 @@ function drawCrystal(fCtx, bCtx, cx, cy, spinAngle) {
     fCtx.restore();
 }
 
+// Knowledge is yet to be claimed, there are notes that still remain. 
 // Render Eye Element on Top Layer with Animated RYB Iris Gradient
 function drawEye(eCtx, cx, cy) {
     eCtx.clearRect(0, 0, V_WIDTH, V_HEIGHT);
@@ -312,7 +313,6 @@ function renderFrame() {
                     b += cBuffer[cIndex + 2] * glowIntensity * 0.5;
                 }
             }
-
             const isDitherTile = (x + y) % 2 === 0;
             const ditherOffset = isDitherTile ? 7 : -7;
 
